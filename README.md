@@ -25,11 +25,9 @@ Sistem klasifikasi dan triase kesehatan kardiovaskular portabel (Smart Health) i
 
 ### Perbandingan Arsitektur Lama vs Edge AI
 
-| Aspek Sistem | Arsitektur Lama (Cloud AI) | Arsitektur Baru (Edge AI - ESP32) |
-| Unit Pemrosesan AI | Server eksternal (FastAPI + LLM API) | Mikrokontroler ESP32 (on-device C++) |
-| Ketergantungan Jaringan | Wajib terhubung Wi-Fi dan internet | 0% (100% mandiri / offline) |
-| Latensi Inferensi | Ratusan ms hingga beberapa detik | Sekitar 9 sampai 10 µs |
-| Privasi Data Pasien | Data fisiologis dikirim ke server luar | Data diproses lokal di dalam perangkat |
+Pada arsitektur lama (Cloud AI), proses pengolahan data dilakukan melalui server eksternal menggunakan FastAPI dan LLM API. Sistem ini membutuhkan koneksi Wi-Fi dan internet untuk menjalankan proses prediksi. Waktu inferensinya berkisar dari ratusan milidetik hingga beberapa detik. Selain itu, data fisiologis pengguna harus dikirim ke server eksternal.
+
+Pada arsitektur baru (Edge AI), seluruh proses pengolahan dan prediksi dilakukan langsung oleh mikrokontroler ESP32 menggunakan bahasa C++. Sistem dapat berjalan secara offline tanpa bergantung pada koneksi internet. Data fisiologis juga diproses secara lokal di dalam perangkat sehingga lebih terjaga privasinya. Berdasarkan target pengujian, latensi inferensi diperkirakan sekitar 9–10 µs. Angka ini perlu dibuktikan melalui pengukuran langsung pada perangkat ESP32.
 
 ## Struktur Repositori
 
