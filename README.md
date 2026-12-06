@@ -92,12 +92,14 @@ MAX30102:
 - GND: GND (ground)
 - SDA: GPIO 21 (data I2C)
 - SCL: GPIO 22 (clock I2C)
+  
 OLED 0.96 inci:
 - VCC: 3V3 (catu daya 3.3V)
 - GND: GND (ground)
 - SDA: GPIO 21 (data I2C)
 - SCL: GPIO 22 (clock I2C)
 - Alamat I2C: 0x3C
+  
 Active Buzzer:
 - (+): GPIO 19 (sinyal keluaran alarm)
 - (-): GND (ground)
