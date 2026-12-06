@@ -85,17 +85,22 @@ Notebook `EdgeAI_SmartHealth.ipynb` mengevaluasi 6 algoritma menggunakan 10-Fold
 
 Hubungkan MAX30102, OLED SSD1306 (0.96" I2C), dan Active Buzzer ke ESP32 DevKit V1:
 
-| Komponen | Pin Modul | Pin ESP32 | Keterangan |
-| MAX30102 | VIN | 3V3 | Catu daya 3.3V |
-| MAX30102 | GND | GND | Ground bersama |
-| MAX30102 | SDA | GPIO 21 | Data I2C |
-| MAX30102 | SCL | GPIO 22 | Clock I2C |
-| OLED 0.96" | VCC | 3V3 | Catu daya 3.3V |
-| OLED 0.96" | GND | GND | Ground bersama |
-| OLED 0.96" | SDA | GPIO 21 | Data I2C (alamat 0x3C) |
-| OLED 0.96" | SCL | GPIO 22 | Clock I2C |
-| Active Buzzer | + | GPIO 19 | Sinyal output alarm triase |
-| Active Buzzer | - | GND | Ground bersama |
+Konfigurasi Koneksi Komponen
+
+MAX30102:
+- VIN: 3V3 (catu daya 3.3V)
+- GND: GND (ground)
+- SDA: GPIO 21 (data I2C)
+- SCL: GPIO 22 (clock I2C)
+OLED 0.96 inci:
+- VCC: 3V3 (catu daya 3.3V)
+- GND: GND (ground)
+- SDA: GPIO 21 (data I2C)
+- SCL: GPIO 22 (clock I2C)
+- Alamat I2C: 0x3C
+Active Buzzer:
+- (+): GPIO 19 (sinyal keluaran alarm)
+- (-): GND (ground)
 
 ## Cara Menjalankan Proyek
 
