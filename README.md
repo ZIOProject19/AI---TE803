@@ -58,11 +58,17 @@ Dataset mengacu pada karakteristik sinyal Photoplethysmogram (PPG) klinis dari B
 - Fitur Input: `bpm` (heart rate dalam denyut/menit) dan `spo2` (saturasi oksigen darah dalam %)
 - Target Output: 4 kelas triase
 
-| Kode | Label Kelas | Kriteria Klinis Utama | Respons OLED dan Buzzer (GPIO 19) |
-| 0 | Normal | 60 ≤ BPM ≤ 100 dan SpO2 ≥ 95% | OLED menampilkan `NORMAL`, buzzer mati |
-| 1 | Mild-Arrhythmia | BPM 44 sampai 59 atau 101 sampai 136, SpO2 ≥ 94% | OLED menampilkan `MILD-ARRHYTHMIA`, buzzer berbunyi dengan jeda lambat |
-| 2 | Hypoxia-Warning | 88% ≤ SpO2 < 95% | OLED menampilkan `HYPOXIA-WARNING`, buzzer berbunyi berkala |
-| 3 | Critical-Alert | SpO2 < 88% atau BPM < 44 atau BPM > 136 | OLED menampilkan `CRITICAL-ALERT`, buzzer menyala terus-menerus |
+Sistem memiliki empat kelas klasifikasi berdasarkan hasil pembacaan BPM (detak jantung per menit) dan SpO2 (perkiraan kadar oksigen dalam darah).
+
+1. Normal (Kode 0): Kondisi ini terdeteksi ketika BPM berada pada rentang 60–100 dan SpO2 minimal 95%. OLED menampilkan tulisan NORMAL, sedangkan buzzer dalam keadaan mati.
+
+2. Mild-Arrhythmia (Kode 1): Kondisi ini terdeteksi ketika BPM berada pada rentang 44–59 atau 101–136, dengan SpO2 minimal 94%. OLED menampilkan tulisan MILD-ARRHYTHMIA, sedangkan buzzer berbunyi dengan jeda lambat.
+
+3. Hypoxia-Warning (Kode 2): Kondisi ini terdeteksi ketika SpO2 berada pada rentang 88% hingga kurang dari 95%. OLED menampilkan tulisan HYPOXIA-WARNING, sedangkan buzzer berbunyi secara berkala.
+
+4. Critical-Alert (Kode 3): Kondisi ini terdeteksi ketika SpO2 kurang dari 88%, BPM kurang dari 44, atau BPM lebih dari 136. OLED menampilkan tulisan CRITICAL-ALERT, sedangkan buzzer menyala terus-menerus.
+
+Catatan: Kriteria tersebut merupakan aturan klasifikasi dalam proyek, bukan standar diagnosis medis. Hasil pembacaan MAX30102 dan klasifikasi sistem tidak dapat digunakan sebagai pengganti pemeriksaan tenaga medis.
 
 ## Perbandingan 6 Algoritma Machine Learning dan Kelayakan ESP32
 
