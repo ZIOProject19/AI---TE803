@@ -33,15 +33,26 @@ Sistem klasifikasi dan triase kesehatan kardiovaskular portabel (Smart Health) i
 
 ## Struktur Repositori
 
+EDGE-AI-SMART-HEALTH/
+│
 ├── 01_dataset/
-│   └── dataset_triase_kardiovaskular_max30102.csv   # Dataset klinis BPM & SpO2 (2.000 sampel, 4 kelas)
+│   └── dataset_triase_kardiovaskular_max30102.csv
+│       └── Dataset BPM dan SpO2 (2.000 sampel, 4 kelas)
+│
 ├── 02_colab_notebooks/
-│   └── EdgeAI_SmartHealth.ipynb                     # Notebook evaluasi 6 algoritma & generator model C++
+│   └── EdgeAI_SmartHealth.ipynb
+│       └── Notebook evaluasi 6 algoritma dan generator model C++
+│
 ├── 03_esp32_firmware/
 │   └── edge_ai_triase/
-│       ├── edge_ai_triase.ino                       # Firmware ESP32 (MAX30102, OLED, Buzzer GPIO 19)
-│       └── edge_triase_model.h                      # Header C++ Decision Tree hasil ekspor Colab
-└── README.md                                        # Dokumentasi utama proyek
+│       ├── edge_ai_triase.ino
+│       │   └── Firmware ESP32 (MAX30102, OLED, dan Buzzer GPIO 19)
+│       │
+│       └── edge_triase_model.h
+│           └── Header C++ Decision Tree hasil ekspor Google Colab
+│
+└── README.md
+    └── Dokumentasi utama proyek                          # Dokumentasi utama proyek
 
 
 ## Dataset dan Kriteria Klinis Triase
