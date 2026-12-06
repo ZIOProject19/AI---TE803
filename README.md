@@ -33,26 +33,23 @@ Sistem klasifikasi dan triase kesehatan kardiovaskular portabel (Smart Health) i
 
 ## Struktur Repositori
 
-EDGE-AI-SMART-HEALTH/
-│
-├── 01_dataset/
-│   └── dataset_triase_kardiovaskular_max30102.csv
-│       └── Dataset BPM dan SpO2 (2.000 sampel, 4 kelas)
-│
-├── 02_colab_notebooks/
-│   └── EdgeAI_SmartHealth.ipynb
-│       └── Notebook evaluasi 6 algoritma dan generator model C++
-│
-├── 03_esp32_firmware/
-│   └── edge_ai_triase/
-│       ├── edge_ai_triase.ino
-│       │   └── Firmware ESP32 (MAX30102, OLED, dan Buzzer GPIO 19)
-│       │
-│       └── edge_triase_model.h
-│           └── Header C++ Decision Tree hasil ekspor Google Colab
-│
-└── README.md
-    └── Dokumentasi utama proyek                          # Dokumentasi utama proyek
+1. 01_dataset
+
+Berisi file dataset_triase_kardiovaskular_max30102.csv, yaitu dataset yang digunakan untuk melatih dan menguji model AI. Dataset berisi 2.000 sampel dengan 4 kelas berdasarkan BPM dan SpO2.
+
+2. 02_colab_notebooks
+
+Berisi file EdgeAI_SmartHealth.ipynb yang digunakan untuk menjalankan proses pelatihan dan membandingkan 6 algoritma Machine Learning, serta menghasilkan model Decision Tree dalam bentuk kode C++.
+
+3. 03_esp32_firmware
+
+Berisi program utama ESP32 dan model AI yang digunakan pada perangkat:
+- edge_ai_triase.ino: Program utama ESP32 untuk membaca sensor MAX30102, menampilkan hasil pada OLED, dan mengaktifkan buzzer.
+- edge_triase_model.h: File model Decision Tree dalam bentuk C++ yang digunakan ESP32 untuk melakukan prediksi secara langsung.
+  
+4. README.md
+
+Berisi dokumentasi utama proyek, mulai dari penjelasan sistem, komponen yang digunakan, cara kerja alat, hingga informasi penggunaan program.
 
 
 ## Dataset dan Kriteria Klinis Triase
