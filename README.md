@@ -1,7 +1,7 @@
 # Edge AI Smart Health: Sistem Triase Kardiovaskular Real-Time pada ESP32
 
-Mata Kuliah: Artificial Intelligence (S1 Teknik Elektro, Telkom University)
-
+Mata Kuliah: Artificial Intelligence (AI)
+Program Studi: S1 Teknik Elektro, Telkom University
 Platform Perangkat Keras: ESP32 DevKit V1, Sensor Optik MAX30102, OLED 0.96" I2C, Active Buzzer (GPIO 19)
 
 ## Anggota Tim
